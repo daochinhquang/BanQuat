@@ -1,0 +1,25 @@
+.divha {
+    padding-top: 50px;
+    width: 100%;
+    justify-items: center;
+}
+
+.divha1 {
+    padding-left: 30px;
+    width: 90%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    padding-top: 30px;
+}
+
+.divha>div>div {
+    width: 100%;
+    height: 250px;
+    border: 1px solid black;
+}
+
+.divha>div>div>img {
+    width: 100%;
+    height: 100%;
+}

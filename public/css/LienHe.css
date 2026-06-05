@@ -1,0 +1,18 @@
+.divlh1 {
+    margin-left: 10%;
+    margin-top: 5%;
+}
+
+.divlh1>b {
+    font-size: 18px;
+}
+
+.divlh1>ul>li {
+    font-size: 20px;
+    padding-top: 10px;
+}
+
+.divlh1>ul>li>a {
+    text-decoration: none;
+    color: red;
+}
